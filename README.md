@@ -58,8 +58,8 @@ I prepared targeted security awareness slides for HR and Marketing covering:
 
 ## Awareness Slides
 
-- [View Project Slides](your-https://docs.google.com/presentation/d/1GrDQo78b5a6HZN3dMhCGswcOjIeuHNaW2Vu-Xjc5fBw/edit?usp=drivesdk)
-- [View Project PDF]([your-existing-pdf-link](https://drive.google.com/file/d/1G2__BPOmJtruAtQ2xdHLc1PnwvUvP-0G/view?usp=drivesdk)
+- [View Project Slides](https://docs.google.com/presentation/d/1GrDQo78b5a6HZN3dMhCGswcOjIeuHNaW2Vu-Xjc5fBw/edit?usp=drivesdk)
+- [View Project PDF](https://drive.google.com/file/d/1G2__BPOmJtruAtQ2xdHLc1PnwvUvP-0G/view?usp=drivesdk)
 
 ## Lessons Learned
 

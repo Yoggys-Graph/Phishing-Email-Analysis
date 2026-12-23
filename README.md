@@ -1,4 +1,4 @@
-# 🎣 Phishing Email Analysis and Security Awareness
+# Phishing Email Analysis and Security Awareness
 
 **Type:** Mastercard Cybersecurity Virtual Experience Program, Forage, simulated environment
 
@@ -56,13 +56,10 @@ I prepared targeted security awareness slides for HR and Marketing covering:
 
 ![Phishing simulation results by team and targeted training for HR and Marketing](screenshots/02-phishing-results-and-training.png)
 
-### Awareness Slides
+## Awareness Slides
 
-🧩 [View Project Slides](https://docs.google.com/presentation/d/1GrDQo78b5a6HZN3dMhCGswcOjIeuHNaW2Vu-Xjc5fBw/edit?usp=drivesdk)
-
-Or:
-
-🧩 [View Project PDF](https://drive.google.com/file/d/1G2__BPOmJtruAtQ2xdHLc1PnwvUvP-0G/view?usp=drivesdk)
+- [View Project Slides](your-https://docs.google.com/presentation/d/1GrDQo78b5a6HZN3dMhCGswcOjIeuHNaW2Vu-Xjc5fBw/edit?usp=drivesdk)
+- [View Project PDF]([your-existing-pdf-link](https://drive.google.com/file/d/1G2__BPOmJtruAtQ2xdHLc1PnwvUvP-0G/view?usp=drivesdk)
 
 ## Lessons Learned
 

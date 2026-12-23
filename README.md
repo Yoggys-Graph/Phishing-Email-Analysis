@@ -56,6 +56,14 @@ I prepared targeted security awareness slides for HR and Marketing covering:
 
 ![Phishing simulation results by team and targeted training for HR and Marketing](screenshots/02-phishing-results-and-training.png)
 
+### Awareness Slides
+
+🧩 [View Project Slides](https://docs.google.com/presentation/d/1GrDQo78b5a6HZN3dMhCGswcOjIeuHNaW2Vu-Xjc5fBw/edit?usp=drivesdk)
+
+Or:
+
+🧩 [View Project PDF](https://drive.google.com/file/d/1G2__BPOmJtruAtQ2xdHLc1PnwvUvP-0G/view?usp=drivesdk)
+
 ## Lessons Learned
 
 - Phishing defense is a people and process problem, not only an email filter problem.
@@ -65,22 +73,3 @@ I prepared targeted security awareness slides for HR and Marketing covering:
 ## Limitations
 
 This was a Forage simulation with sample data. No real employees were phished and no production systems were involved.
-
-
-
-
-
-
-## 🖼️ Screenshot and 🧩 Document
-
-🖼️![Analyse Phishing Email](https://github.com/Yoggys-Graph/SIEM-Dashboard/blob/main/assets/Cybersecurity-Projects-5.png)
-
-🖼️![Phishing Email](https://github.com/Yoggys-Graph/SIEM-Dashboard/blob/main/assets/Cybersecurity-Projects-6.png)
-
-🧩 [View Project slides](https://docs.google.com/presentation/d/1GrDQo78b5a6HZN3dMhCGswcOjIeuHNaW2Vu-Xjc5fBw/edit?usp=drivesdk)
-
-Or:
-
-🧩 [View Project pdf](https://drive.google.com/file/d/1G2__BPOmJtruAtQ2xdHLc1PnwvUvP-0G/view?usp=drivesdk)
-
-
